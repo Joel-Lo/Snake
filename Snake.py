@@ -547,7 +547,7 @@ def film(facts: dict):
 
 def browser(facts: dict, open_tab: bool = True) -> Path:
     facts_out, packed = film(facts)
-    page = output_dir() / "Snake.html"
+    page = output_dir() / "index.html"
 
     safe_facts = json.dumps(facts_out).replace("</", "<\\/")
     safe_title = facts_out["title"].replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
